@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Visibility Scanner — Is Your Business Invisible to AI?</title>
+  <meta name="description" content="Free AI Visibility Score for your website. Find out if ChatGPT, Perplexity & Google AI can find your business.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: { 50:'#eef2ff', 100:'#e0e7ff', 400:'#818cf8', 500:'#6366f1', 600:'#4f46e5', 700:'#4338ca', 900:'#312e81' },
+            dark: { 800:'#1e1b2e', 900:'#0f0d1a', 950:'#080713' }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { background: #080713; }
+    .gradient-text { background: linear-gradient(135deg, #818cf8, #c084fc, #f472b6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .glow { box-shadow: 0 0 40px rgba(99,102,241,.25); }
+    .card-hover { transition: transform .2s, box-shadow .2s; }
+    .card-hover:hover { transform: translateY(-4px); box-shadow: 0 8px 30px rgba(99,102,241,.2); }
+    @keyframes pulse-slow { 0%,100%{opacity:.6} 50%{opacity:1} }
+    .pulse-slow { animation: pulse-slow 3s ease-in-out infinite; }
+  </style>
+</head>
+<body class="text-gray-200 antialiased">
+
+  <!-- Nav -->
+  <nav class="fixed top-0 w-full z-50 bg-dark-950/80 backdrop-blur border-b border-white/5">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#" class="text-xl font-bold tracking-tight"><span class="gradient-text">AI Visibility</span> Scanner</a>
+      <div class="hidden sm:flex items-center gap-6 text-sm text-gray-400">
+        <a href="#features" class="hover:text-white transition">Features</a>
+        <a href="#pricing" class="hover:text-white transition">Pricing</a>
+        <a href="#hero-form" class="bg-brand-600 hover:bg-brand-500 text-white px-4 py-2 rounded-lg font-medium transition">Get Free Score</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="relative min-h-screen flex items-center pt-20">
+    <!-- BG grid -->
+    <div class="absolute inset-0 bg-[linear-gradient(rgba(99,102,241,.07)_1px,transparent_1px),linear-gradient(90deg,rgba(99,102,241,.07)_1px,transparent_1px)] bg-[size:60px_60px]"></div>
+    <div class="absolute top-1/4 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-brand-600/20 rounded-full blur-[120px] pulse-slow"></div>
+
+    <div class="relative max-w-4xl mx-auto px-6 text-center">
+      <div class="inline-block mb-6 px-4 py-1.5 rounded-full border border-brand-400/30 bg-brand-400/10 text-brand-400 text-sm font-medium">
+        🔍 Free AI Visibility Check
+      </div>
+      <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight mb-6">
+        Is Your Business<br><span class="gradient-text">Invisible to AI?</span>
+      </h1>
+      <p class="text-lg sm:text-xl text-gray-400 max-w-2xl mx-auto mb-10">
+        30% of consumers now use ChatGPT &amp; Perplexity instead of Google.<br class="hidden sm:block">
+        Find out if they can find <em>you</em>.
+      </p>
+
+      <!-- URL Input -->
+      <form id="hero-form" action="#" method="GET" class="max-w-xl mx-auto flex flex-col sm:flex-row gap-3 mb-5">
+        <input
+          type="url"
+          name="url"
+          required
+          placeholder="Enter your website URL…"
+          class="flex-1 px-5 py-4 rounded-xl bg-white/5 border border-white/10 text-white placeholder-gray-500 focus:outline-none focus:border-brand-500 focus:ring-2 focus:ring-brand-500/30 text-lg"
+        >
+        <button type="submit" class="px-8 py-4 bg-brand-600 hover:bg-brand-500 rounded-xl text-white font-semibold text-lg transition glow whitespace-nowrap">
+          Scan Now — Free
+        </button>
+      </form>
+      <p class="text-sm text-gray-500">✓ Free &nbsp; ✓ No signup &nbsp; ✓ 30-second results</p>
+    </div>
+  </section>
+
+  <!-- Problem -->
+  <section class="py-24 relative">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="text-3xl sm:text-4xl font-bold mb-6">The Problem</h2>
+      <p class="text-gray-400 text-lg max-w-2xl mx-auto mb-10">
+        AI search is replacing Google. When someone asks ChatGPT <em>"best dentist near me"</em>, your website needs to be the answer — not your competitor's.
+      </p>
+      <div class="inline-flex items-center gap-4 bg-red-500/10 border border-red-500/20 rounded-2xl px-8 py-5">
+        <span class="text-5xl font-black text-red-400">87%</span>
+        <span class="text-left text-gray-300 text-sm leading-snug">of small business websites fail<br>basic AI readability tests</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="py-24 bg-white/[.02]">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl sm:text-4xl font-bold mb-4">What We Check</h2>
+        <p class="text-gray-400 text-lg">5 dimensions that determine if AI can find and recommend your business</p>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-6">
+        <!-- cards -->
+        <div class="card-hover bg-white/5 border border-white/10 rounded-2xl p-6 text-center">
+          <div class="text-4xl mb-4">🏷️</div>
+          <h3 class="font-semibold mb-2">Schema Markup</h3>
+          <p class="text-sm text-gray-400">Structured data that helps AI understand your business</p>
+        </div>
+        <div class="card-hover bg-white/5 border border-white/10 rounded-2xl p-6 text-center">
+          <div class="text-4xl mb-4">📄</div>
+          <h3 class="font-semibold mb-2">llms.txt</h3>
+          <p class="text-sm text-gray-400">The new standard file AI models look for on your site</p>
+        </div>
+        <div class="card-hover bg-white/5 border border-white/10 rounded-2xl p-6 text-center">
+          <div class="text-4xl mb-4">🤖</div>
+          <h3 class="font-semibold mb-2">AI Bot Access</h3>
+          <p class="text-sm text-gray-400">Whether AI crawlers can actually reach your pages</p>
+        </div>
+        <div class="card-hover bg-white/5 border border-white/10 rounded-2xl p-6 text-center">
+          <div class="text-4xl mb-4">📐</div>
+          <h3 class="font-semibold mb-2">Content Structure</h3>
+          <p class="text-sm text-gray-400">Headings, FAQs, and formats AI can easily extract</p>
+        </div>
+        <div class="card-hover bg-white/5 border border-white/10 rounded-2xl p-6 text-center">
+          <div class="text-4xl mb-4">👁️</div>
+          <h3 class="font-semibold mb-2">AI Search Visibility</h3>
+          <p class="text-sm text-gray-400">Are you showing up in ChatGPT, Perplexity & Gemini?</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Score Preview -->
+  <section class="py-24">
+    <div class="max-w-4xl mx-auto px-6">
+      <div class="bg-white/5 border border-white/10 rounded-3xl p-8 sm:p-12 flex flex-col sm:flex-row items-center gap-10">
+        <!-- Before / After -->
+        <div class="flex gap-8 text-center">
+          <div>
+            <div class="text-6xl font-black text-red-400">23</div>
+            <div class="text-sm text-gray-500 mt-1">Before</div>
+          </div>
+          <div class="text-4xl text-gray-600 self-center">→</div>
+          <div>
+            <div class="text-6xl font-black text-green-400">89</div>
+            <div class="text-sm text-gray-500 mt-1">After</div>
+          </div>
+        </div>
+        <div class="flex-1">
+          <p class="text-lg font-medium mb-2">"We went from invisible to recommended."</p>
+          <p class="text-gray-400 text-sm">After our AI optimization, this dental practice started appearing in ChatGPT recommendations for their city — bringing in 12 new patient inquiries in the first month.</p>
+          <p class="text-gray-500 text-xs mt-3">— Local dental practice, Austin TX</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="py-24 bg-white/[.02]">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl sm:text-4xl font-bold mb-4">Simple Pricing</h2>
+        <p class="text-gray-400 text-lg">Start free. Upgrade when you see the results.</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+        <!-- Free -->
+        <div class="card-hover bg-white/5 border border-white/10 rounded-2xl p-8">
+          <h3 class="text-lg font-semibold text-gray-300 mb-1">Free</h3>
+          <div class="text-4xl font-black mb-1">$0</div>
+          <p class="text-sm text-gray-500 mb-6">one-time scan</p>
+          <ul class="space-y-3 text-sm text-gray-300 mb-8">
+            <li class="flex gap-2"><span class="text-brand-400">✓</span> AI Visibility Score (0–100)</li>
+            <li class="flex gap-2"><span class="text-brand-400">✓</span> Top-level issue summary</li>
+            <li class="flex gap-2"><span class="text-brand-400">✓</span> Competitor comparison (1)</li>
+            <li class="flex gap-2 text-gray-500"><span>✗</span> Detailed fix recommendations</li>
+            <li class="flex gap-2 text-gray-500"><span>✗</span> Monthly tracking</li>
+          </ul>
+          <a href="#hero-form" class="block text-center py-3 rounded-xl border border-white/10 hover:border-brand-500 text-sm font-medium transition">Get Free Score</a>
+        </div>
+        <!-- Pro -->
+        <div class="card-hover bg-brand-600/10 border-2 border-brand-500 rounded-2xl p-8 relative">
+          <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-brand-600 text-white text-xs font-bold px-3 py-1 rounded-full">MOST POPULAR</div>
+          <h3 class="text-lg font-semibold text-gray-300 mb-1">Pro</h3>
+          <div class="text-4xl font-black mb-1">$49<span class="text-lg font-normal text-gray-400">/mo</span></div>
+          <p class="text-sm text-gray-500 mb-6">ongoing optimization</p>
+          <ul class="space-y-3 text-sm text-gray-300 mb-8">
+            <li class="flex gap-2"><span class="text-brand-400">✓</span> Full AI audit report</li>
+            <li class="flex gap-2"><span class="text-brand-400">✓</span> Fix recommendations + guides</li>
+            <li class="flex gap-2"><span class="text-brand-400">✓</span> Monthly score tracking</li>
+            <li class="flex gap-2"><span class="text-brand-400">✓</span> Competitor monitoring (3)</li>
+            <li class="flex gap-2"><span class="text-brand-400">✓</span> Email alerts on changes</li>
+          </ul>
+          <a href="#hero-form" class="block text-center py-3 rounded-xl bg-brand-600 hover:bg-brand-500 text-white text-sm font-semibold transition glow">Start Free Trial</a>
+        </div>
+        <!-- Done for you -->
+        <div class="card-hover bg-white/5 border border-white/10 rounded-2xl p-8">
+          <h3 class="text-lg font-semibold text-gray-300 mb-1">Done-for-You</h3>
+          <div class="text-4xl font-black mb-1">$800</div>
+          <p class="text-sm text-gray-500 mb-6">one-time project</p>
+          <ul class="space-y-3 text-sm text-gray-300 mb-8">
+            <li class="flex gap-2"><span class="text-brand-400">✓</span> Everything in Pro</li>
+            <li class="flex gap-2"><span class="text-brand-400">✓</span> We implement all fixes</li>
+            <li class="flex gap-2"><span class="text-brand-400">✓</span> Schema + llms.txt setup</li>
+            <li class="flex gap-2"><span class="text-brand-400">✓</span> FAQ & content rewrite</li>
+            <li class="flex gap-2"><span class="text-brand-400">✓</span> 30-day verification retest</li>
+          </ul>
+          <a href="#hero-form" class="block text-center py-3 rounded-xl border border-white/10 hover:border-brand-500 text-sm font-medium transition">Talk to Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="py-24">
+    <div class="max-w-3xl mx-auto px-6 text-center">
+      <h2 class="text-3xl sm:text-4xl font-bold mb-4">Don't Let AI Search Leave You Behind</h2>
+      <p class="text-gray-400 text-lg mb-10">Get your free AI Visibility Score in 30 seconds. No signup, no credit card.</p>
+      <form action="#" method="GET" class="max-w-xl mx-auto flex flex-col sm:flex-row gap-3">
+        <input
+          type="url"
+          name="url"
+          required
+          placeholder="yourwebsite.com"
+          class="flex-1 px-5 py-4 rounded-xl bg-white/5 border border-white/10 text-white placeholder-gray-500 focus:outline-none focus:border-brand-500 focus:ring-2 focus:ring-brand-500/30 text-lg"
+        >
+        <button type="submit" class="px-8 py-4 bg-brand-600 hover:bg-brand-500 rounded-xl text-white font-semibold text-lg transition glow whitespace-nowrap">
+          Scan Now — Free
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/5 py-10">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-gray-500">
+      <span><span class="gradient-text font-semibold">AI Visibility</span> Scanner © 2026</span>
+      <div class="flex gap-6">
+        <a href="#" class="hover:text-gray-300 transition">Privacy</a>
+        <a href="#" class="hover:text-gray-300 transition">Terms</a>
+        <a href="mailto:hello@example.com" class="hover:text-gray-300 transition">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
